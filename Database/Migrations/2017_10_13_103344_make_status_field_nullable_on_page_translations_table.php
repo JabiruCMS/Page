@@ -14,7 +14,7 @@ class MakeStatusFieldNullableOnPageTranslationsTable extends Migration
     public function up()
     {
         Schema::table('page__page_translations', function (Blueprint $table) {
-            $table->string('status')->nullable()->change();
+            $table->string('status')->nullable()->default('1')->change();
         });
     }
 
