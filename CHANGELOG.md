@@ -1,5 +1,8 @@
 # Page Module
 
+## v13.0.2 (2026-12-30)
+ * [BUG] typo in the Czech label of the permission to create pages
+
 ## v13.0.1 (2026-12-30)
  * [BUG] Czech messages and labels that were still in English
 
