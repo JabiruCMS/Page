@@ -1,6 +1,6 @@
 # Page Module
 
-## v13.0.1 (unreleased)
+## v13.0.1 (2026-12-30)
  * [BUG] Czech messages and labels that were still in English
 
 ## v13.0 (2026-12-06)
