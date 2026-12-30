@@ -26,7 +26,7 @@ return [
 
     'back to index' => 'Zpět na seznam stránek',
     'list resource' => 'Seznam stránek',
-    'create resource' => 'Vytvořit stránk',
+    'create resource' => 'Vytvořit stránku',
     'edit resource' => 'Upravit stránku',
     'destroy resource' => 'Smazat stránku',
 
