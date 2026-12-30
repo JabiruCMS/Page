@@ -18,7 +18,7 @@ return [
     'og_description' => 'Facebook (OG) popis',
     'og_type' => 'Facebook (OG) typ',
     'template' => 'Název šablony stránky',
-    'is homepage' => 'Homepage ?',
+    'is homepage' => 'Úvodní stránka?',
     'body' => 'Obsah',
     'status' => 'Je dostupná na frontendu?',
     'live' => 'Stránka je zveřejněna na webu',
@@ -34,8 +34,8 @@ return [
     'edit-page' => 'Upravit stránku',
     'validation' => [
         'attributes' => [
-            'title' => 'title',
-            'body' => 'body',
+            'title' => 'titulek',
+            'body' => 'obsah',
         ],
     ],
     'facebook-types' => [

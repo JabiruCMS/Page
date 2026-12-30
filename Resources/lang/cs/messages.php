@@ -1,14 +1,14 @@
 <?php
 
 return [
-    'page created' => 'Page successfully created.',
-    'page not found' => 'Page not found.',
-    'page updated' => 'Page successfully updated.',
-    'page deleted' => 'Page successfully deleted.',
+    'page created' => 'Stránka byla úspěšně vytvořena.',
+    'page not found' => 'Stránka nebyla nalezena.',
+    'page updated' => 'Stránka byla úspěšně upravena.',
+    'page deleted' => 'Stránka byla úspěšně smazána.',
 
-    'template is required' => 'The template name is required.',
-    'title is required' => 'The title is required.',
-    'slug is required' => 'The slug is required.',
-    'body is required' => 'The body is required.',
-    'only one homepage allowed' => 'Only one homepage is allowed',
+    'template is required' => 'Název šablony je povinný.',
+    'title is required' => 'Titulek je povinný.',
+    'slug is required' => 'Slug je povinný.',
+    'body is required' => 'Obsah je povinný.',
+    'only one homepage allowed' => 'Úvodní stránka může být jen jedna',
 ];
