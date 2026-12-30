@@ -1,5 +1,8 @@
 # Page Module
 
+## v13.0.3 (unreleased)
+ * [BUG] the page form works on a site without a frontend theme: it offers no templates instead of failing
+
 ## v13.0.2 (2026-12-30)
  * [BUG] typo in the Czech label of the permission to create pages
 

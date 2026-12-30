@@ -34,6 +34,10 @@ class PageTemplatesController extends Controller
     {
         $path = $this->getCurrentThemeBasePath();
 
+        if ($path === null) {
+            return collect();
+        }
+
         $templates = [];
 
         foreach ($this->finder->excluding(config('asgard.page.config.template-ignored-directories', []))->allFiles($path . '/views') as $template) {
@@ -55,11 +59,20 @@ class PageTemplatesController extends Controller
     /**
      * Get the base path of the current theme.
      *
-     * @return string
+     * @return string|null
      */
     private function getCurrentThemeBasePath()
     {
-        return $this->themeManager->find(setting('core::template'))->getPath();
+        // a site without a frontend theme has no page templates
+        $name = (string) setting('core::template');
+
+        try {
+            $theme = $name !== '' ? $this->themeManager->find($name) : null;
+        } catch (\Exception $e) {
+            $theme = null;
+        }
+
+        return $theme ? $theme->getPath() : null;
     }
 
     /**
