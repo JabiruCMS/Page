@@ -1,6 +1,6 @@
 # Page Module
 
-## v13.0.3 (unreleased)
+## v13.0.3 (2026-12-30)
  * [BUG] the page form works on a site without a frontend theme: it offers no templates instead of failing
 
 ## v13.0.2 (2026-12-30)
